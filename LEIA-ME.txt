@@ -1,0 +1,102 @@
+AUTO MECÂNICA DBOSCHE — LANDING PAGE
+
+Como visualizar:
+1. Extraia o ZIP.
+2. Abra index.html em um navegador ou publique a pasta em um serviço de hospedagem estática.
+
+Arquivos:
+- index.html: estrutura e conteúdo.
+- style.css: identidade visual, tipografia, responsividade e interações.
+- script.js: menu mobile e ano automático.
+- assets/: logo da Dbosche, fotos reais, marcas e ícones dos serviços.
+
+Dados de contato:
+- Endereço: R. Lindor de Souza Leite, 915 - Parque Cidade Nova, Mogi Guaçu - SP, 13845-405.
+- Telefone: (19) 3861-4431.
+- WhatsApp para atendimento e agendamento: +55 19 98214-3851.
+- E-mail: adm.dbosche@gmail.com.
+- Instagram institucional: @automecanicadbosche.
+- Agendamento exclusivamente pelo WhatsApp.
+
+Seção de marcas:
+- Liqui Moly, Brembo, Mobil e Motul: recortes da arte de banner em alta resolução fornecida pela empresa, preservando proporções.
+- Tirreno: wordmark vetorial redesenhado a partir da apresentação institucional oficial da marca.
+
+Serviços: ícones recortados da arte de serviços enviada pela empresa.
+
+Observação: a página utiliza Google Fonts (DM Sans e Manrope), carregadas pela internet. Em caso de indisponibilidade, o navegador usa fontes alternativas.
+
+
+ATUALIZAÇÃO DA SEÇÃO DE MARCAS
+- A seção apresenta 17 marcas: Liqui Moly, Brembo, Mobil, Tirreno, Motul, Elring, Monroe, KYB, MANN-FILTER, Hengst, Denso, Bosch, Mopar, GM, NGK, Fras-le e Fremax.
+- Todos os logotipos são exibidos em cartões de mesmo tamanho.
+- As imagens usam largura e altura automáticas com limites máximos; não há alongamento nem compressão do arquivo-fonte.
+- Os quatro logotipos raster originais (Liqui Moly, Brembo, Mobil e Motul) foram recortados ao conteúdo visível sem alterar sua proporção.
+- Os logotipos hospedados em fontes externas exigem conexão com a internet ao abrir o site. Para publicação, recomenda-se baixar os arquivos oficiais e hospedá-los localmente após aprovação de uso.
+
+Fontes consultadas para identificação/obtenção das marcas:
+- KYB: https://kyb-europe.com/portugal/ativos-da-marca-kyb/
+- MANN-FILTER: https://www.mann-hummel.com/pt-br/marcas.html
+- Hengst: https://www.hengst.com/en/service
+- Monroe: https://www.monroe.com/
+- Fremax: https://www.fremax.com.br/
+- Frasle Mobility: https://www.fraslemobility.com/
+- NGK/Niterra: https://www.ngkntk.com/
+- Demais marcas: perfis de identidade de marca Brandfetch e páginas oficiais consultadas.
+
+
+ATUALIZAÇÃO DOS ÍCONES DE SERVIÇOS
+- Os 12 ícones pixelados em PNG foram substituídos por SVGs vetoriais locais.
+- Os SVGs foram desenhados em traço consistente e escalável, com fundo azul e pictogramas brancos, mantendo a linguagem visual azul/branca da arte de referência.
+- Como são vetores, permanecem nítidos em telas de alta resolução e não dependem de serviços externos.
+- Referência visual e biblioteca consultada: Lucide Icons (licença ISC), https://lucide.dev/ e https://lucide.dev/guide/
+
+
+REVISÃO VISUAL — MARCAS E SERVIÇOS
+- Seção de marcas reorganizada com 17 cartões de tamanho uniforme.
+- Logotipos exibidos com largura e altura automáticas, object-fit: contain e limites máximos; nenhuma imagem é deformada.
+- Cada logo tem fallback tipográfico estilizado para evitar cartões vazios quando o servidor externo não responde.
+- NGK foi atualizada para NGK Spark Plugs, a marca associada a velas e componentes de ignição. Fontes: https://www.ngkntk.com/products/ngk-ignition-parts/ e https://www.ngkntk.com/products/spark-plugs/
+- Os 12 ícones de serviços foram redesenhados em SVG vetorial local, com proporção 64x64, fundo azul e pictogramas maiores, centralizados e específicos para cada serviço.
+- Font Awesome foi consultado como referência de iconografia automotiva: https://fontawesome.com/icons/categories/automotive
+- Alguns logotipos externos são servidos pelos respectivos sites de imagem/fornecedores e precisam de internet. Se não carregarem, o fallback textual evita cartão em branco.
+
+
+ÍCONEGRAFIA DOS SERVIÇOS — ATUALIZAÇÃO FINAL
+- A grade usa ícones vetoriais Font Awesome Free 6.7.2, carregados pelo stylesheet oficial do CDN cdnjs.
+- Ícones por serviço: diagnóstico/injeção (medidor), limpeza de bicos (spray), análise de gases (emissões), câmbio (engrenagens), suspensão (veículo), freios (disco), air bag (proteção de ocupante), ABS (selo tipográfico), módulos e eletrônica embarcada (microchip), codificação de chaves (chave), programações (notebook com código).
+- Os pictogramas são escaláveis e mantêm a mesma dimensão, cor e alinhamento.
+- Fonte da biblioteca e referência automotiva: https://fontawesome.com/icons/categories/automotive
+
+
+CORREÇÃO DE LOGOTIPOS — 22/12/2026
+- Todos os cartões de marcas usam uma área de imagem uniforme de 210x82 px (limites máximos), centralizada e com object-fit: contain; largura/altura não são forçadas.
+- O logotipo Hengst foi substituído pelo arquivo enviado pelo cliente (Hengst Primaerlogo Blau-Gelb).
+- KYB usa o arquivo de marca publicado no site oficial KYB Europe; há fallback local para evitar cartão vazio.
+- DENSO, BOSCH e MOPAR receberam arquivos PNG locais com o padrão quadriculado removido, usando os logotipos visíveis na captura enviada.
+- A remoção de fundo não altera o desenho da marca; os PNGs são transparentes e recortados para o limite visível do logo.
+- Fonte oficial KYB: https://kyb-europe.com/brand-assets/ (KYB logo download). As diretrizes da marca recomendam não alterar, separar ou colocar o logo em fundos que prejudiquem sua leitura.
+
+
+APRESENTAÇÃO — REFINO FINAL DA SEÇÃO DE MARCAS
+- Grade refinada com cartões discretos, alinhamento consistente e escala óptica individual por marca.
+- Imagens dimensionadas por limites máximos de largura/altura com object-fit: contain; nenhuma proporção é forçada.
+- Última fileira centralizada em telas grandes; grade responsiva para tablet e celular.
+- DENSO substituído por wordmark vetorial nítido; GM substituído por marca vetorial limpa sem fundo quadriculado.
+- Hengst usa o logotipo enviado pelo cliente.
+- Referências consultadas: manual e media center oficial LIQUI MOLY (https://www.liqui-moly.com/en/company/design-manual.html e https://www.liqui-moly.com/en/partners/service/media-center.html); manual de logo Hengst (https://www.hengst.com/en/service/logo); logotipo Brembo 2022 (https://commons.wikimedia.org/wiki/File:Brembo_logo_(2022).svg); logotipo Bosch (https://commons.wikimedia.org/wiki/File:Bosch-logo.svg); material NGK Spark Plugs (https://ngksparkplugs.com/).
+- Observação: a seção é uma apresentação de marcas de referência informadas pela oficina; não declara parceria oficial, patrocínio ou certificação das fabricantes.
+
+
+AJUSTE DE LOGOTIPOS — VERSÃO DE APRESENTAÇÃO
+- LIQUI MOLY, Brembo, Mobil, Motul e Bosch agora usam artes vetoriais SVG, evitando serrilhamento e deformação por imagens rasterizadas.
+- GM foi substituído pelo símbolo corporativo atual de General Motors (2021), e não por uma composição genérica de letras em um quadrado.
+- O CSS preserva a proporção natural com width/height automáticos e object-fit: contain; cada marca recebe limite óptico específico sem esticar a imagem.
+- A grade desktop mantém cinco colunas e centraliza os dois últimos cartões como um par na última linha; tablet e celular voltam ao fluxo automático.
+- Referências dos vetores: Wikimedia Commons, com origem indicada nas páginas dos arquivos:
+  * LIQUI MOLY: https://commons.wikimedia.org/wiki/File:Liqui-moly.svg
+  * Brembo: https://commons.wikimedia.org/wiki/File:Brembo_logo_(2022).svg (fonte do SVG indicada como brembo.com)
+  * Mobil: https://commons.wikimedia.org/wiki/File:Mobil_logo.svg
+  * Motul: https://commons.wikimedia.org/wiki/File:Motul_logo.svg
+  * Bosch: https://commons.wikimedia.org/wiki/File:Bosch-logo.svg (fonte indicada como brandguide.bosch.com)
+  * General Motors: https://commons.wikimedia.org/wiki/File:General_Motors_(2021).svg (fonte original GM)
